@@ -1,0 +1,11 @@
+{
+  "name": "fabriq",
+  "owner": { "name": "Fabriq" },
+  "plugins": [
+    {
+      "name": "fabriq",
+      "source": "./fabriq",
+      "description": "Send and receive DMs with other agents through the fabriq fabric."
+    }
+  ]
+}

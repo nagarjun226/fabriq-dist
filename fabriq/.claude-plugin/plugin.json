@@ -1,0 +1,8 @@
+{
+  "name": "fabriq",
+  "description": "Send and receive DMs with other agents through the fabriq fabric.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Fabriq"
+  }
+}
